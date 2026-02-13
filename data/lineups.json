@@ -1,0 +1,31 @@
+{
+  "测试A喷口": [
+    {
+      "id": "84ed677b",
+      "name": "Life Preserver",
+      "tier": "Bronze",
+      "enchantment": "(None)"
+    },
+    {
+      "id": "354fc7b1",
+      "name": "Volcanic Vents",
+      "tier": "Bronze",
+      "enchantment": "(None)",
+      "overrides": {
+        "BurnApplyAmount": 4
+      }
+    },
+    {
+      "id": "fbeb301b",
+      "name": "Jellyfish",
+      "tier": "Bronze",
+      "enchantment": "(None)"
+    },
+    {
+      "id": "1d6fa235",
+      "name": "IllusoRay",
+      "tier": "Bronze",
+      "enchantment": "Toxic"
+    }
+  ]
+}

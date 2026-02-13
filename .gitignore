@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+.claude/
+# 大型数据文件（可重新抓取）
+data/raw/cards_full.json
